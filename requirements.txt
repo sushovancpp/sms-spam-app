@@ -1,0 +1,14 @@
+# Core ML
+tensorflow
+tensorflow-hub
+numpy
+
+# Backend API
+fastapi
+uvicorn[standard]
+pydantic
+
+# Frontend
+streamlit
+pandas
+requests
